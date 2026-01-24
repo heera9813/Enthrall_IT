@@ -1,25 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
   <reporter-output>
+    <line>
+      <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: login-signup]<--------> has been clicked<br>]]>
+    </line>
+    <line>
+      <![CDATA[Sleeping ... zZz 2000<br>]]>
+    </line>
+    <line>
+      <![CDATA[heerachow@gmail.com <-----> has been put into <-----> [[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: id_username]<br>]]>
+    </line>
+    <line>
+      <![CDATA[Sleeping ... zZz 2000<br>]]>
+    </line>
+    <line>
+      <![CDATA[Poranergohin9813$ <-----> has been put into <-----> [[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: password]<br>]]>
+    </line>
+    <line>
+      <![CDATA[Sleeping ... zZz 2000<br>]]>
+    </line>
+    <line>
+      <![CDATA[Proxy element for: DefaultElementLocator 'By.xpath: //*[@id='loginBtn']'<--------> has been clicked<br>]]>
+    </line>
+    <line>
+      <![CDATA[Sleeping ... zZz 2000<br>]]>
+    </line>
+    <line>
+      <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: //*[normalize-space()='View Course Materials']]<--------> has been clicked<br>]]>
+    </line>
+    <line>
+      <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: //*[normalize-space()='Automation']]<--------> has been clicked<br>]]>
+    </line>
+    <line>
+      <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: (//*[contains (text(),'Enroll')]) [1]]<--------> has been clicked<br>]]>
+    </line>
+    <line>
+      <![CDATA[Sleeping ... zZz 2000<br>]]>
+    </line>
   </reporter-output>
-  <suite started-at="2025-12-04T23:34:36 EST" name="Default suite" finished-at="2025-12-04T23:34:52 EST" duration-ms="16314">
+  <suite started-at="2026-01-24T00:02:46 EST" name="Default suite" finished-at="2026-01-24T00:03:23 EST" duration-ms="37655">
     <groups>
     </groups>
-    <test started-at="2025-12-04T23:34:36 EST" name="Default test" finished-at="2025-12-04T23:34:52 EST" duration-ms="16314">
-      <class name="test_pages.Login_page_test">
-        <test-method is-config="true" signature="set_up()[pri:0, instance:test_pages.Login_page_test@4218d6a3]" started-at="2025-12-04T23:34:36 EST" name="set_up" finished-at="2025-12-04T23:34:41 EST" duration-ms="5314" status="PASS">
+    <test started-at="2026-01-24T00:02:46 EST" name="Default test" finished-at="2026-01-24T00:03:23 EST" duration-ms="37655">
+      <class name="testpages.DashboardPageTest">
+        <test-method is-config="true" signature="initialReporting()[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:02:45 EST" name="initialReporting" finished-at="2026-01-24T00:02:46 EST" duration-ms="330" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- set_up -->
-        <test-method signature="login_page_test()[pri:0, instance:test_pages.Login_page_test@4218d6a3]" started-at="2025-12-04T23:34:41 EST" name="login_page_test" finished-at="2025-12-04T23:34:52 EST" duration-ms="10588" status="PASS">
+        </test-method> <!-- initialReporting -->
+        <test-method is-config="true" signature="beforeClassSetUp()[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:02:46 EST" name="beforeClassSetUp" finished-at="2026-01-24T00:02:46 EST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login_page_test -->
-        <test-method is-config="true" signature="tear_up()[pri:0, instance:test_pages.Login_page_test@4218d6a3]" started-at="2025-12-04T23:34:52 EST" name="tear_up" finished-at="2025-12-04T23:34:52 EST" duration-ms="365" status="PASS">
+        </test-method> <!-- beforeClassSetUp -->
+        <test-method is-config="true" signature="initialTest(java.lang.reflect.Method)[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:02:46 EST" name="initialTest" finished-at="2026-01-24T00:02:46 EST" duration-ms="13" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpages.DashboardPageTest.dashboard_test()]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tear_up -->
-      </class> <!-- test_pages.Login_page_test -->
+        </test-method> <!-- initialTest -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:02:46 EST" name="setUp" finished-at="2026-01-24T00:02:51 EST" duration-ms="5116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="dashboard_test()[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:02:51 EST" name="dashboard_test" finished-at="2026-01-24T00:03:23 EST" duration-ms="32129" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: login-signup]<--------> has been clicked<br>]]>
+            </line>
+            <line>
+              <![CDATA[Sleeping ... zZz 2000<br>]]>
+            </line>
+            <line>
+              <![CDATA[heerachow@gmail.com <-----> has been put into <-----> [[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: id_username]<br>]]>
+            </line>
+            <line>
+              <![CDATA[Sleeping ... zZz 2000<br>]]>
+            </line>
+            <line>
+              <![CDATA[Poranergohin9813$ <-----> has been put into <-----> [[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: password]<br>]]>
+            </line>
+            <line>
+              <![CDATA[Sleeping ... zZz 2000<br>]]>
+            </line>
+            <line>
+              <![CDATA[Proxy element for: DefaultElementLocator 'By.xpath: //*[@id='loginBtn']'<--------> has been clicked<br>]]>
+            </line>
+            <line>
+              <![CDATA[Sleeping ... zZz 2000<br>]]>
+            </line>
+            <line>
+              <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: //*[normalize-space()='View Course Materials']]<--------> has been clicked<br>]]>
+            </line>
+            <line>
+              <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: //*[normalize-space()='Automation']]<--------> has been clicked<br>]]>
+            </line>
+            <line>
+              <![CDATA[[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: (//*[contains (text(),'Enroll')]) [1]]<--------> has been clicked<br>]]>
+            </line>
+            <line>
+              <![CDATA[Sleeping ... zZz 2000<br>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- dashboard_test -->
+        <test-method is-config="true" signature="afterEachTest(java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:03:23 EST" name="afterEachTest" finished-at="2026-01-24T00:03:23 EST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpages.DashboardPageTest.dashboard_test()]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[[TestResult name=dashboard_test status=SUCCESS method=DashboardPageTest.dashboard_test()[pri:0, instance:testpages.DashboardPageTest@2df3b89c] output=[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: login-signup]<--------> has been clicked<br>]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterEachTest -->
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:03:23 EST" name="tearUp" finished-at="2026-01-24T00:03:23 EST" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+        <test-method is-config="true" signature="publishReport()[pri:0, instance:testpages.DashboardPageTest@2df3b89c]" started-at="2026-01-24T00:03:23 EST" name="publishReport" finished-at="2026-01-24T00:03:24 EST" duration-ms="273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- publishReport -->
+      </class> <!-- testpages.DashboardPageTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

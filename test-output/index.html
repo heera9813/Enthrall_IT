@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\ferdu\AppData\Local\Temp\testng-eclipse-1154243876\testng-customsuite.xml</span>
+                    <span>C:\Users\ferdu\AppData\Local\Temp\testng-eclipse--1935101017\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -103,7 +103,7 @@
                     <div class="method-list-content passed suite-Default_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="test_pages.Login_page_test" class="method navigator-link" hash-for-method="login_page_test">login_page_test</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="testpages.DashboardPageTest" class="method navigator-link" hash-for-method="dashboard_test">dashboard_test</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Default_suite -->
@@ -121,14 +121,14 @@
           <div class="suite-Default_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">test_pages.Login_page_test</span>
+              <span class="class-name">testpages.DashboardPageTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="login_page_test">
-                  </a> <!-- login_page_test -->
-                  <span class="method-name">login_page_test</span>
+                  <a name="dashboard_test">
+                  </a> <!-- dashboard_test -->
+                  <span class="method-name">dashboard_test</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -136,7 +136,7 @@
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\ferdu\AppData\Local\Temp\testng-eclipse-1154243876\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\ferdu\AppData\Local\Temp\testng-eclipse--1935101017\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -145,11 +145,11 @@
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;test_pages.Login_page_test&quot;&gt;
+      &lt;class name=&quot;testpages.DashboardPageTest&quot;&gt;
         &lt;methods&gt;
-          &lt;include name=&quot;login_page_test&quot;/&gt;
+          &lt;include name=&quot;dashboard_test&quot;/&gt;
         &lt;/methods&gt;
-      &lt;/class&gt; &lt;!-- test_pages.Login_page_test --&gt;
+      &lt;/class&gt; &lt;!-- testpages.DashboardPageTest --&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -191,14 +191,14 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'login_page_test')
-data.setCell(0, 2, 'test_pages.Login_page_test')
-data.setCell(0, 3, 10588);
+data.setCell(0, 1, 'dashboard_test')
+data.setCell(0, 2, 'testpages.DashboardPageTest')
+data.setCell(0, 3, 32129);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 10 seconds</span>
+              <span class="suite-total-time">Total running time: 32 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -209,13 +209,37 @@ return data;
             <span class="header-content">Reporter output for Default suite</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">dashboard_test</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: login-signup]<--------> has been clicked<br></span>
+                <span class="reporter-method-output">Sleeping ... zZz 2000<br></span>
+                <span class="reporter-method-output">heerachow@gmail.com <-----> has been put into <-----> [[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: id_username]<br></span>
+                <span class="reporter-method-output">Sleeping ... zZz 2000<br></span>
+                <span class="reporter-method-output">Poranergohin9813$ <-----> has been put into <-----> [[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> id: password]<br></span>
+                <span class="reporter-method-output">Sleeping ... zZz 2000<br></span>
+                <span class="reporter-method-output">Proxy element for: DefaultElementLocator 'By.xpath: //*[@id='loginBtn']'<--------> has been clicked<br></span>
+                <span class="reporter-method-output">Sleeping ... zZz 2000<br></span>
+                <span class="reporter-method-output">[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: //*[normalize-space()='View Course Materials']]<--------> has been clicked<br></span>
+                <span class="reporter-method-output">[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: //*[normalize-space()='Automation']]<--------> has been clicked<br></span>
+                <span class="reporter-method-output">[[EdgeDriver: MicrosoftEdge on windows (d00e9baf8ef451801647da86c67fd0a7)] -> xpath: (//*[contains (text(),'Enroll')]) [1]]<--------> has been clicked<br></span>
+                <span class="reporter-method-output">Sleeping ... zZz 2000<br></span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">0 ignored methods</span>
+            <span class="header-content">1 ignored method</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">testpages.DashboardPageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">enrollnow_test</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Default_suite" class="panel">
@@ -224,19 +248,39 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">test_pages.Login_page_test</div> <!-- chronological-class-name -->
-              <div class="configuration-method before">
-                <span class="method-name">set_up</span>
+              <div class="chronological-class-name">testpages.DashboardPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">initialReporting</span>
                 <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-class before">
+                <span class="method-name">beforeClassSetUp</span>
+                <span class="method-start">363 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">initialTest(public void testpages.DashboardPageTest.dashboard_test())</span>
+                <span class="method-start">378 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(edge)</span>
+                <span class="method-start">392 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">login_page_test</span>
-                <span class="method-start">5314 ms</span>
+                <span class="method-name">dashboard_test</span>
+                <span class="method-start">5508 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">tear_up</span>
-                <span class="method-start">15908 ms</span>
+                <span class="method-name">afterEachTest(public void testpages.DashboardPageTest.dashboard_test(), [TestResult name=dashboard_test status=SUC...)</span>
+                <span class="method-start">37637 ms</span>
               </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearUp</span>
+                <span class="method-start">37637 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-suite after">
+                <span class="method-name">publishReport</span>
+                <span class="method-start">38023 ms</span>
+              </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
       </div> <!-- main-panel-root -->
